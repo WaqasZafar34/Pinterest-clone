@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f8f8;
+  color: #333;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 0;
+  color: #e60023;
+}
+
+header input {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+.gallery {
+  column-count: 4;
+  column-gap: 15px;
+  padding: 20px;
+}
+
+.pin {
+  background: white;
+  display: inline-block;
+  margin: 0 0 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.pin:hover {
+  transform: scale(1.03);
+}
+
+.pin img {
+  width: 100%;
+  display: block;
+}
+
+.pin-info {
+  padding: 10px;
+}
+
+.pin-info h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.pin-info p {
+  font-size: 13px;
+  color: gray;
+  margin: 0;
+}
+
+/* Responsive grid */
+@media (max-width: 1000px) {
+  .gallery {
+    column-count: 3;
+  }
+}
+@media (max-width: 700px) {
+  .gallery {
+    column-count: 2;
+  }
+}
+@media (max-width: 500px) {
+  .gallery {
+    column-count: 1;
+  }
+}
